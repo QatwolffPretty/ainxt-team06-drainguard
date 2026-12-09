@@ -440,8 +440,11 @@ export default function Page() {
         <h2>Remote inspection / 5G</h2>
 
         <p>
-          Not connected — live video integration
-          and network verification are pending.
+          <PumpInspection
+            asset={selected}
+            mode={snapshot?.mode}
+            unavailable={!!error}
+            />
         </p>
 
         <small>
