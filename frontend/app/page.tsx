@@ -1,3 +1,6 @@
+import PumpInspection from "./PumpInspection";
+
+
 "use client";
 
 import {
